@@ -31,3 +31,4 @@
 /home/overshot/Documents/Learn/api_platzi_dotnet/BaseApi/obj/Debug/net10.0/BaseApi.pdb
 /home/overshot/Documents/Learn/api_platzi_dotnet/BaseApi/obj/Debug/net10.0/BaseApi.genruntimeconfig.cache
 /home/overshot/Documents/Learn/api_platzi_dotnet/BaseApi/obj/Debug/net10.0/ref/BaseApi.dll
+/home/overshot/Documents/Learn/api_platzi_dotnet/BaseApi/obj/Debug/net10.0/BaseApi.sourcelink.json
