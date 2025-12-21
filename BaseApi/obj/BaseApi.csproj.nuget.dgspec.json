@@ -1,26 +1,25 @@
 {
   "format": 1,
   "restore": {
-    "/home/overshot/Documents/Learn/api_platzi_dotnet/BaseApi/BaseApi.csproj": {}
+    "/Users/overshot/Documents/Code/api_platzi_dotnet/BaseApi/BaseApi.csproj": {}
   },
   "projects": {
-    "/home/overshot/Documents/Learn/api_platzi_dotnet/BaseApi/BaseApi.csproj": {
+    "/Users/overshot/Documents/Code/api_platzi_dotnet/BaseApi/BaseApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/overshot/Documents/Learn/api_platzi_dotnet/BaseApi/BaseApi.csproj",
+        "projectUniqueName": "/Users/overshot/Documents/Code/api_platzi_dotnet/BaseApi/BaseApi.csproj",
         "projectName": "BaseApi",
-        "projectPath": "/home/overshot/Documents/Learn/api_platzi_dotnet/BaseApi/BaseApi.csproj",
-        "packagesPath": "/home/overshot/.nuget/packages/",
-        "outputPath": "/home/overshot/Documents/Learn/api_platzi_dotnet/BaseApi/obj/",
+        "projectPath": "/Users/overshot/Documents/Code/api_platzi_dotnet/BaseApi/BaseApi.csproj",
+        "packagesPath": "/Users/overshot/.nuget/packages/",
+        "outputPath": "/Users/overshot/Documents/Code/api_platzi_dotnet/BaseApi/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/overshot/.nuget/NuGet/NuGet.Config"
+          "/Users/overshot/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
         ],
         "sources": {
-          "/usr/lib/dotnet/library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -69,7 +68,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/10.0.100/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.101/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",

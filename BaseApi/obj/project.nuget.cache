@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "oCA0b6SrZAs=",
+  "dgSpecHash": "MsoUgPHrZe0=",
   "success": true,
-  "projectFilePath": "/home/overshot/Documents/Learn/api_platzi_dotnet/BaseApi/BaseApi.csproj",
+  "projectFilePath": "/Users/overshot/Documents/Code/api_platzi_dotnet/BaseApi/BaseApi.csproj",
   "expectedPackageFiles": [
-    "/home/overshot/.nuget/packages/microsoft.aspnetcore.openapi/10.0.0/microsoft.aspnetcore.openapi.10.0.0.nupkg.sha512",
-    "/home/overshot/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512"
+    "/Users/overshot/.nuget/packages/microsoft.aspnetcore.openapi/10.0.0/microsoft.aspnetcore.openapi.10.0.0.nupkg.sha512",
+    "/Users/overshot/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512"
   ],
   "logs": []
 }
